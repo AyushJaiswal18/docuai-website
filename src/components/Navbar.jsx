@@ -1,5 +1,6 @@
 import { projectData } from '../data'
 import { useState } from 'react'
+import Logo from './Logo'
 
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
@@ -10,8 +11,8 @@ export default function Navbar() {
         <div className="flex justify-between items-center h-16 sm:h-20">
           <div className="flex items-center gap-2 sm:gap-3">
             <div className="relative">
-              <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-purple-600 via-pink-600 to-rose-600 flex items-center justify-center shadow-lg shadow-purple-500/30">
-                <span className="text-white font-bold text-sm sm:text-lg">D</span>
+              <div className="flex items-center justify-center">
+                <Logo />
               </div>
               <div className="absolute -top-1 -right-1 w-2 h-2 sm:w-3 sm:h-3 bg-green-500 rounded-full border-2 border-[#0a0a0a] animate-pulse"></div>
             </div>

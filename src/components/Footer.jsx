@@ -1,4 +1,5 @@
 import { projectData } from '../data'
+import Logo from './Logo'
 
 export default function Footer() {
   return (
@@ -7,8 +8,8 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 sm:gap-12 mb-8 sm:mb-12">
           <div className="sm:col-span-2">
             <div className="flex items-center gap-3 mb-4 sm:mb-6">
-              <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-purple-600 via-pink-600 to-rose-600 flex items-center justify-center shadow-lg shadow-purple-500/30">
-                <span className="text-white font-bold text-base sm:text-lg">D</span>
+              <div className="flex items-center justify-center">
+                <Logo className="w-8 h-8 sm:w-10 sm:h-10" />
               </div>
               <div>
                 <span className="text-lg sm:text-xl font-bold text-white">{projectData.project.name}</span>
